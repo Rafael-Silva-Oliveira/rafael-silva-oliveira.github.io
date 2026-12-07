@@ -249,3 +249,46 @@ d-appendix {
     }
   }
 }
+
+/* Keep the sidebar table of contents in view while reading.
+ *
+ * d-contents is a normal grid item, so it scrolls away with the article.
+ * Two things are needed to make it follow along:
+ *
+ * 1. Distill sets `overflow-x: hidden` on d-article, which turns it into a
+ *    scroll container and breaks position: sticky for its children.
+ *    `overflow-x: clip` clips the same way without creating one (browsers
+ *    without support keep the old behaviour: the TOC simply scrolls away).
+ * 2. A sticky item can only travel inside its grid area. The default
+ *    `span 4` covers just a few rows, so the span is widened to the full
+ *    article height. 999 rows is far above the longest post (~250 blocks);
+ *    if a post ever exceeds it the TOC just stops sticking near the end.
+ *
+ * The height cap keeps a long TOC scrollable on its own, clear of the fixed
+ * navbar (5rem) and of the fixed footer (~2.25rem) plus a little breathing
+ * room. Desktop only: below 1025px the TOC is a static box above the text.
+ */
+@media (min-width: 1025px) {
+  d-article {
+    overflow-x: clip;
+
+    d-contents {
+      position: sticky;
+      top: 5rem;
+      grid-row: auto / span 999;
+      max-height: calc(100vh - 5rem - 3.5rem);
+      overflow-y: auto;
+      scrollbar-width: thin;
+      scrollbar-color: var(--global-divider-color) transparent;
+
+      &::-webkit-scrollbar {
+        width: 6px;
+      }
+
+      &::-webkit-scrollbar-thumb {
+        background-color: var(--global-divider-color);
+        border-radius: 3px;
+      }
+    }
+  }
+}
