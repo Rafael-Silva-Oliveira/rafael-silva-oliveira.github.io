@@ -1,0 +1,95 @@
+/*****************************
+ * Tool chips (shared by the CV "Tools" card and the tutorial "Tools used" strip)
+ *****************************/
+
+.tool-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem 0.45rem;
+}
+
+a.tool-chip,
+span.tool-chip {
+  display: inline-flex;
+  align-items: baseline;
+  gap: 0.3rem;
+  padding: 0.16rem 0.55rem;
+  border: 1px solid var(--global-divider-color);
+  border-radius: 999px;
+  background-color: var(--global-card-bg-color);
+  color: var(--global-text-color) !important;
+  font-size: 0.78rem;
+  line-height: 1.55;
+  text-decoration: none !important;
+  white-space: nowrap;
+  transition:
+    color 0.15s ease,
+    background-color 0.15s ease,
+    border-color 0.15s ease;
+}
+
+a.tool-chip:hover {
+  border-color: var(--global-theme-color);
+  background-color: var(--global-theme-color);
+  color: #fff !important;
+}
+
+.tool-chip .tool-version {
+  font-size: 0.66rem;
+  opacity: 0.65;
+}
+
+a.tool-chip:hover .tool-version {
+  opacity: 0.8;
+}
+
+/*****************************
+ * CV "Tools" card
+ *****************************/
+
+.tool-group {
+  margin-bottom: 1rem;
+}
+
+.tool-group:last-child {
+  margin-bottom: 0;
+}
+
+.tool-group-title {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.45rem;
+  color: var(--global-theme-color);
+  font-size: 0.8rem;
+  font-weight: 600;
+}
+
+/*****************************
+ * Tutorial "Tools used" strip
+ *****************************/
+
+.tool-stack {
+  margin: 0 0 1.75rem;
+  padding: 0.9rem 1rem 0.95rem;
+  border: 1px solid var(--global-divider-color);
+  border-left: 3px solid var(--global-theme-color);
+  border-radius: 0.3rem;
+  background-color: var(--global-card-bg-color);
+}
+
+.tool-stack .tool-stack-label {
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 0.55rem;
+  color: var(--global-theme-color);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.tool-stack .tool-chips {
+  gap: 0.35rem 0.4rem;
+}

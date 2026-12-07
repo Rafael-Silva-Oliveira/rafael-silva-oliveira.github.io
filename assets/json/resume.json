@@ -434,6 +434,69 @@
 			"summary": ""
 		}
 	],
+	"tools": [
+		{
+			"name": "Single-cell & spatial (scverse)",
+			"icon": "fa-solid fa-dna",
+			"items": [
+				{"name": "Scanpy", "url": "https://github.com/scverse/scanpy"},
+				{"name": "AnnData", "url": "https://github.com/scverse/anndata"},
+				{"name": "Squidpy", "url": "https://github.com/scverse/squidpy"},
+				{"name": "SpatialData", "url": "https://github.com/scverse/spatialdata"},
+				{"name": "sopa", "url": "https://github.com/prism-oncology/sopa"},
+				{"name": "novae", "url": "https://github.com/MICS-Lab/novae"},
+				{"name": "scvi-tools", "url": "https://github.com/scverse/scvi-tools"}
+			]
+		},
+		{
+			"name": "Cancer subtyping & cell annotation",
+			"icon": "fa-solid fa-shapes",
+			"items": [
+				{"name": "cNMF", "url": "https://github.com/dylkot/cNMF"},
+				{"name": "CellTypist", "url": "https://github.com/Teichlab/celltypist"},
+				{"name": "RCTD-py", "url": "https://github.com/p-gueguen/rctd-py"},
+				{"name": "FlashDeconv", "url": "https://github.com/cafferychen777/flashdeconv"},
+				{"name": "decoupler", "url": "https://github.com/scverse/decoupler"},
+				{"name": "Enrichmap", "url": "https://github.com/secrierlab/EnrichMap"}
+			]
+		},
+		{
+			"name": "Statistics & survival",
+			"icon": "fa-solid fa-chart-line",
+			"items": [
+				{"name": "pandas", "url": "https://github.com/pandas-dev/pandas"},
+				{"name": "NumPy", "url": "https://github.com/numpy/numpy"},
+				{"name": "SciPy", "url": "https://github.com/scipy/scipy"},
+				{"name": "statsmodels", "url": "https://github.com/statsmodels/statsmodels"},
+				{"name": "lifelines", "url": "https://github.com/CamDavidsonPilon/lifelines"},
+				{"name": "scikit-learn", "url": "https://github.com/scikit-learn/scikit-learn"},
+				{"name": "survival (R)", "url": "https://github.com/therneau/survival"}
+			]
+		},
+		{
+			"name": "Bulk RNA-seq & differential expression",
+			"icon": "fa-solid fa-flask",
+			"items": [
+				{"name": "DESeq2", "url": "https://bioconductor.org/packages/DESeq2/"},
+				{"name": "GSEApy", "url": "https://github.com/zqfang/GSEApy"},
+				{"name": "rnanorm", "url": "https://github.com/biocpy/rnanorm"}
+			]
+		},
+		{
+			"name": "Engineering & platform",
+			"icon": "fa-solid fa-code",
+			"items": [
+				{"name": "Python", "url": "https://www.python.org/"},
+				{"name": "R", "url": "https://www.r-project.org/"},
+				{"name": "Bash", "url": "https://www.gnu.org/software/bash/"},
+				{"name": "Git", "url": "https://git-scm.com/"},
+				{"name": "Docker", "url": "https://www.docker.com/"},
+				{"name": "Nextflow", "url": "https://github.com/nextflow-io/nextflow"},
+				{"name": "Azure", "url": "https://azure.microsoft.com/"},
+				{"name": "SQL"}
+			]
+		}
+	],
 	"skills": [
 		{
 			"name": "Programming",

@@ -1,0 +1,19 @@
+<div class="tool-groups">
+  {% for group in data[1] %}
+    <div class="tool-group">
+      <div class="tool-group-title">
+        {% if group.icon %}<i class="{{ group.icon }}"></i>{% endif %}
+        <span>{{ group.name }}</span>
+      </div>
+      <div class="tool-chips">
+        {% for item in group.items %}
+          {% if item.url %}
+            <a class="tool-chip" href="{{ item.url }}" target="_blank" rel="noopener noreferrer">{{ item.name }}</a>
+          {% else %}
+            <span class="tool-chip">{{ item.name }}</span>
+          {% endif %}
+        {% endfor %}
+      </div>
+    </div>
+  {% endfor %}
+</div>

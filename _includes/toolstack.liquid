@@ -1,0 +1,23 @@
+{% if page.tools and page.tools.size > 0 %}
+  <div class="tool-stack">
+    <div class="tool-stack-label">
+      <i class="fa-solid fa-toolbox"></i>
+      <span>{{ page.tools_label | default: "Tools used in this tutorial" }}</span>
+    </div>
+    <div class="tool-chips">
+      {% for tool in page.tools %}
+        {% if tool.url %}
+          <a class="tool-chip" href="{{ tool.url }}" target="_blank" rel="noopener noreferrer">
+            {{- tool.name -}}
+            {%- if tool.version %}<span class="tool-version">{{ tool.version }}</span>{% endif -%}
+          </a>
+        {% else %}
+          <span class="tool-chip">
+            {{- tool.name -}}
+            {%- if tool.version %}<span class="tool-version">{{ tool.version }}</span>{% endif -%}
+          </span>
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+{% endif %}
