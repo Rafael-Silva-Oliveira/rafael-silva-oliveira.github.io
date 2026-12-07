@@ -554,7 +554,7 @@
 			"name": "Bulk RNA-seq & differential expression",
 			"icon": "fa-solid fa-flask",
 			"items": [
-				{"name": "DESeq2", "url": "https://bioconductor.org/packages/DESeq2/"},
+				{"name": "PyDESeq2", "url": "https://github.com/owkin/PyDESeq2"},
 				{"name": "GSEApy", "url": "https://github.com/zqfang/GSEApy"},
 				{"name": "rnanorm", "url": "https://github.com/biocpy/rnanorm"}
 			]
