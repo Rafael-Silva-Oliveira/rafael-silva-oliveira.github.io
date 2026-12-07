@@ -291,4 +291,13 @@ d-appendix {
       }
     }
   }
+
+  /* Distill draws section rules full-bleed (hr { grid-column: screen }), so
+   * they used to run straight through the margin. Now that the TOC floats
+   * there, keep them inside the text column. The `.post` prefix is needed
+   * because Distill injects its stylesheet after main.css, so an equally
+   * specific `d-article hr` would lose to it. */
+  .post d-article > hr {
+    grid-column: text;
+  }
 }
