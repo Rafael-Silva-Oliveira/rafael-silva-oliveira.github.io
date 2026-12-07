@@ -74,7 +74,9 @@ jobs:
       - name: Setup Ruby 💎
         uses: ruby/setup-ruby@v1
         with:
-          ruby-version: "3.3.5"
+          # "3.3" (not a pinned patch) — hosted runners only build the latest
+          # patch of each series, so pinning 3.3.5 broke on ubuntu-26.04.
+          ruby-version: "3.3"
           bundler-cache: true
       - name: Setup Python 🐍
         uses: actions/setup-python@v5
