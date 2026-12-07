@@ -70,8 +70,11 @@ a.tool-chip:hover .tool-version {
  *****************************/
 
 .tool-stack {
+  /* Distill lays <d-article> out as a CSS grid and stretches its items;
+     without this the box inherits the height of its grid row. */
+  align-self: start;
   margin: 0 0 1.75rem;
-  padding: 0.9rem 1rem 0.95rem;
+  padding: 0.75rem 1rem 0.8rem;
   border: 1px solid var(--global-divider-color);
   border-left: 3px solid var(--global-theme-color);
   border-radius: 0.3rem;
