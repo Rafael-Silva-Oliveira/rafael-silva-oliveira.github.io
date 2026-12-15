@@ -149,16 +149,24 @@
 	],
 	"certificates": [
 		{
-			"name": "PyTorch: Techniques and Ecosystem Tools",
+			"name": "PyTorch for Deep Learning (Professional Certificate)",
 			"issuer": "DeepLearning.AI (Coursera)",
-			"date": "2026-08-15",
-			"url": "/assets/certificates/2026-pytorch-techniques-and-ecosystems.pdf"
-		},
-		{
-			"name": "PyTorch: Fundamentals",
-			"issuer": "DeepLearning.AI (Coursera)",
-			"date": "2026-07-28",
-			"url": "/assets/certificates/2026-pytorch-fundamentals.pdf"
+			"date": "2026-12-15",
+			"url": "/assets/certificates/2026-pytorch-for-deep-learning-professional-certificate.pdf",
+			"courses": [
+				{
+					"name": "PyTorch: Advanced Architectures and Deployment",
+					"url": "/assets/certificates/2026-pytorch-advanced-architectures-and-deployment.pdf"
+				},
+				{
+					"name": "PyTorch: Techniques and Ecosystem Tools",
+					"url": "/assets/certificates/2026-pytorch-techniques-and-ecosystems.pdf"
+				},
+				{
+					"name": "PyTorch: Fundamentals",
+					"url": "/assets/certificates/2026-pytorch-fundamentals.pdf"
+				}
+			]
 		},
 		{
 			"name": "UNIX Shell Scripting in Life Sciences",
