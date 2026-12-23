@@ -2,12 +2,14 @@
 layout: page
 title: NZBridge
 description: A browser extension and Zotero plugin for bidirectional sync between Zotero and Google NotebookLM. Push your research library into NotebookLM for AI-powered analysis, then pull generated notes back into Zotero.
-img: assets/img/nzbridge/social-preview.png
+img: assets/img/nzbridge/01-cover-nzbridge-pro.png
 importance: 2
 category: fun
 github: https://github.com/Rafael-Silva-Oliveira/NZBridge
 slug: nzbridge
 ---
+
+{% include figure.liquid loading="eager" path="assets/img/nzbridge/01-cover-nzbridge-pro.png" class="img-fluid rounded z-depth-1" alt="NZBridge — two-way bridge between Zotero and Gemini Notebook, Free and Pro" %}
 
 ## What problem am I addressing?
 
@@ -39,26 +41,7 @@ It supports two directions:
 
 Pick a Zotero collection, hit sync, and NZBridge takes care of the rest. It uploads PDFs via drag-and-drop, adds URLs for items that don't have local files, handles batch processing, catches duplicates, and even names the notebook after your collection.
 
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/nzbridge/01-forward-sync-ready.png" class="img-fluid rounded z-depth-1" alt="NZBridge extension showing a selected Zotero collection ready to sync" caption="Collection selected, ready to sync" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/nzbridge/03-forward-sync-progress.png" class="img-fluid rounded z-depth-1" alt="Forward sync in progress with loading indicator" caption="Sync in progress" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/nzbridge/02-forward-sync-done.png" class="img-fluid rounded z-depth-1" alt="Forward sync complete showing 3 items synced" caption="Sync complete" %}
-    </div>
-</div>
-
-<div class="row mt-3">
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/nzbridge/04-notebooklm-sources.png" class="img-fluid rounded z-depth-1" alt="NotebookLM showing uploaded sources from Zotero" caption="Sources show up in NotebookLM" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/nzbridge/05-notebooklm-chat.png" class="img-fluid rounded z-depth-1" alt="NotebookLM chat interface with uploaded research sources" caption="Chat with your research sources" %}
-    </div>
-</div>
+{% include figure.liquid loading="eager" path="assets/img/nzbridge/04-import-from-zotero.png" class="img-fluid rounded z-depth-1" alt="NZBridge Import from Zotero tab showing all-at-once library uploads with per-attachment control" caption="All-at-once library uploads with per-attachment control" %}
 
 ---
 
@@ -68,15 +51,22 @@ Once you're done chatting with your papers in NotebookLM, switch to the "To Zote
 
 From there, if you're using [Notero](https://github.com/dvanoni/notero), those notes automatically flow into your Notion workspace too.
 
+{% include figure.liquid loading="eager" path="assets/img/nzbridge/03-export-studio-artifacts.png" class="img-fluid rounded z-depth-1" alt="NZBridge Export to Zotero tab showing Studio artifact extraction with per-item progress bars" caption="Export every Studio output back to Zotero in one click" %}
+
+---
+
+## NZBridge Pro
+
+NZBridge is free for core Zotero &harr; Gemini Notebook sync. **NZBridge Pro** adds full Studio artifact exports (Audio & Video Overviews, Slide Decks, Reports, Mind Maps, Infographics, Flashcards & Quizzes), automatic reference links, all-at-once uploads, and workflow automation.
+
+{% include figure.liquid loading="eager" path="assets/img/nzbridge/02-free-vs-pro-comparison.png" class="img-fluid rounded z-depth-1" alt="Feature comparison table between NZBridge Free and NZBridge Pro" caption="Free vs. NZBridge Pro" %}
+
 <div class="row mt-3">
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/nzbridge/06-backward-sync-notes.png" class="img-fluid rounded z-depth-1" alt="NZBridge To Zotero tab showing found notes ready for import" caption="Found notes in the 'To Zotero' tab" %}
+        {% include figure.liquid loading="eager" path="assets/img/nzbridge/05-relate-across-notebooks.png" class="img-fluid rounded z-depth-1" alt="NZBridge Relate tab showing citation-aware suggestions across notebooks" caption="Relate notes across notebooks" %}
     </div>
     <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/nzbridge/07-zotero-library.png" class="img-fluid rounded z-depth-1" alt="Zotero library showing imported document from NotebookLM" caption="Imported item in Zotero" %}
-    </div>
-    <div class="col-sm mt-3 mt-md-0">
-        {% include figure.liquid loading="eager" path="assets/img/nzbridge/08-zotero-note-detail.png" class="img-fluid rounded z-depth-1" alt="Full note content imported into Zotero with rich formatting" caption="Full note content in Zotero" %}
+        {% include figure.liquid loading="eager" path="assets/img/nzbridge/06-settings-and-automation.png" class="img-fluid rounded z-depth-1" alt="NZBridge settings showing note templates, auto-sync interval, and history" caption="Settings and workflow automation" %}
     </div>
 </div>
 
